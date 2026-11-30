@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ryan Nguyen (Nguyễn Trung Nghị) | Sales Executive — H-Cargo International Logistics</title>
+  <meta name="description" content="Hồ sơ năng lực & Giải pháp cước biển Xuất/Nhập khẩu (Nông sản, Dệt may), Thủ tục Hải quan trọn gói - Ryan Nguyen, H-Cargo International Logistics." />
+  
+  <!-- Google Fonts: Archivo (Đồng bộ nhận diện H-Cargo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Archivo', 'Arial', 'sans-serif'],
+          },
+          colors: {
+            hcargo: {
+              navy: '#042841',
+              dark: '#0b1c2c',
+              red: '#da2128',
+              redHover: '#b8191f',
+              cream: '#faf9f5',
+              slate: '#475569',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Archivo', sans-serif;
+      color: #0f172a;
+      background-color: #ffffff;
+    }
+    /* Họa tiết container/lưới tinh tế trên nền Hero xanh navy */
+    .hero-pattern {
+      background-color: #042841;
+      background-image: 
+        radial-gradient(circle at 85% 30%, rgba(218, 33, 40, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 15% 80%, rgba(14, 116, 144, 0.18) 0%, transparent 50%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+    }
+    .card-hover {
+      transition: transform 0.22s cubic-bezier(0.2, 0.65, 0.25, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px -10px rgba(4, 40, 65, 0.14);
+      border-color: rgba(218, 33, 40, 0.45);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-hcargo-red selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- THANH ĐIỀU HƯỚNG (STICKY NAVBAR)                                      -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 bg-hcargo-dark/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo H-CARGO Vector sắc nét (Không lo vỡ ảnh) -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none" aria-label="H-Cargo International Logistics">
+          <svg class="w-10 h-10 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Biểu tượng 4 mũi tên chữ H đặc trưng của H-Cargo -->
+            <path d="M12 22H25L20 32L12 22Z" fill="#da2128"/>
+            <path d="M27 12H41L36 24H29L32 17H25L27 12Z" fill="#da2128"/>
+            <path d="M27 29H35L30 42H40L38 48H22L27 29Z" fill="#da2128"/>
+            <path d="M44 26L52 38H38L41 33H45L41 26H44Z" fill="#da2128"/>
+          </svg>
+          <div class="flex flex-col">
+            <span class="text-white font-extrabold italic tracking-wider text-xl sm:text-2xl leading-none">H-CARGO</span>
+            <span class="text-[10px] tracking-[0.2em] text-slate-400 uppercase mt-1 font-semibold">International Logistics</span>
+          </div>
+        </a>
+
+        <!-- Menu Desktop (6 mục chuẩn B2B) -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-200">
+          <a href="#profile" class="hover:text-white transition-colors">Hồ sơ</a>
+          <a href="#pillars" class="hover:text-white transition-colors">Thị trường</a>
+          <a href="#services" class="hover:text-white transition-colors">Dịch vụ</a>
+          <a href="#capabilities" class="hover:text-white transition-colors">Năng lực</a>
+          <a href="#routes" class="hover:text-white transition-colors">Tuyến hàng</a>
+          <a href="#process" class="hover:text-white transition-colors">Quy trình</a>
+        </nav>
+
+        <!-- Nút CTA Đỏ nổi bật -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="#quote-section" class="inline-flex items-center gap-2 bg-hcargo-red hover:bg-hcargo-redHover text-white font-semibold text-sm px-5 py-2.5 rounded-lg shadow-lg shadow-red-900/30 transition-all">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+            </svg>
+            <span>Nhận báo giá</span>
+          </a>
+        </div>
+
+        <!-- Nút Hamburger Mobile -->
+        <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 focus:outline-none" aria-label="Mở menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-hcargo-dark border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
+      <a href="#profile" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium">Hồ sơ</a>
+      <a href="#pillars" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium">Thị trường</a>
+      <a href="#services" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium">Dịch vụ</a>
+      <a href="#capabilities" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium">Năng lực</a>
+      <a href="#routes" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium">Tuyến hàng</a>
+      <a href="#process" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-white font-medium">Quy trình</a>
+      <div class="pt-2">
+        <a href="#quote-section" class="flex items-center justify-center gap-2 w-full bg-hcargo-red hover:bg-hcargo-redHover text-white font-semibold py-3 rounded-lg">
+          <span>Nhận báo giá ngay</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- TẦNG 1: HERO BANNER (NỀN XANH NAVY ĐẬM)                               -->
+  <!-- ===================================================================== -->
+  <section class="hero-pattern relative overflow-hidden pt-12 pb-16 lg:pt-20 lg:pb-24 text-white">
+    <!-- Chữ nền trang trí mờ phía sau -->
+    <div class="pointer-events-none select-none absolute -bottom-8 right-0 text-[120px] lg:text-[210px] font-extrabold tracking-tighter text-white/[0.03] leading-none">
+      H-CARGO
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Cột trái (~60%): Định vị thương hiệu & giá trị -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-3">
+            <span class="w-8 h-[2px] bg-hcargo-red"></span>
+            <span class="text-xs sm:text-sm font-bold tracking-[0.18em] text-rose-400 uppercase">
+              H-CARGO INTERNATIONAL LOGISTICS
+            </span>
+          </div>
+
+          <div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1]">
+              Ryan Nguyen
+            </h1>
+            <p class="text-lg sm:text-xl font-medium text-slate-300 mt-1.5">
+              Nguyễn Trung Nghị
+            </p>
+          </div>
+
+          <div class="space-y-1.5 border-l-2 border-hcargo-red pl-4">
+            <p class="text-lg sm:text-xl font-bold text-white">
+              Sales Executive — H-Cargo International Logistics
+            </p>
+            <p class="text-base sm:text-lg font-medium text-sky-200">
+              Chuyên gia giải pháp cước biển Xuất & Nhập khẩu (Nông sản · Dệt may)
+            </p>
+          </div>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Đối tác tư vấn giao nhận vận tải quốc tế tại TP. Hồ Chí Minh; chuyên sâu tuyến cước biển FCL/LCL đi <strong class="text-white font-semibold">Mỹ, EU, Trung Quốc, Nhật Bản, Hàn Quốc, Ấn Độ & Thái Lan</strong> cùng thủ tục hải quan trọn gói. <strong class="text-white font-bold">Think Big – Do Simple:</strong> giải pháp logistics minh bạch, kiểm soát lịch tàu chủ động và tối ưu chi phí cho doanh nghiệp.
+          </p>
+
+          <!-- Hai nút CTA song song chuẩn thiết kế H-Cargo -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#quote-section" class="inline-flex items-center justify-center gap-2.5 bg-hcargo-red hover:bg-hcargo-redHover text-white font-bold px-7 py-3.5 rounded-lg shadow-lg shadow-red-950/40 transition-all text-base">
+              <span>Nhận báo giá ngay</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+              </svg>
+            </a>
+            <a href="#routes" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-hcargo-navy font-bold px-7 py-3.5 rounded-lg transition-all text-base">
+              <span>Xem tuyến thế mạnh</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cột phải (~40%): Thẻ chân dung cá nhân tạo niềm tin -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="w-full max-w-sm bg-hcargo-dark/90 border border-white/15 rounded-2xl p-3.5 shadow-2xl">
+            <div class="relative aspect-[4/4.4] w-full overflow-hidden rounded-xl bg-slate-800">
+              <!-- Thay ảnh chân dung của bạn bằng file TTN_2.jpg cùng thư mục với file index.html -->
+              <img 
+                src="TTN_2.jpg" 
+                alt="Ryan Nguyen - Nguyễn Trung Nghị | H-Cargo International Logistics" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.onerror=null; this.src='https://placehold.co/600x660/0b1c2c/ffffff?text=Ryan+Nguyen%0ASales+Executive+-+H-Cargo';"
+              />
+              <!-- Nhãn xác thực góc dưới ảnh -->
+              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-hcargo-dark via-hcargo-dark/85 to-transparent p-4 pt-10">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="text-white font-bold text-lg leading-tight">Ryan Nguyen</p>
+                    <p class="text-xs text-slate-300 mt-0.5">Sales Executive · TP. Hồ Chí Minh</p>
+                  </div>
+                  <span class="inline-flex items-center gap-1.5 bg-hcargo-red/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-md">
+                    <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                    24/7 Support
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TẦNG 2: DẢI 4 SỐ LIỆU CHỨNG MINH NĂNG LỰC (NỀN TỐI NỐI LIỀN HERO)      -->
+  <!-- ===================================================================== -->
+  <section class="bg-hcargo-dark border-t border-white/10 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-white/10">
+        
+        <div class="p-6 sm:p-8">
+          <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">07<span class="text-hcargo-red">+</span></p>
+          <p class="text-sm font-semibold text-slate-200 mt-2">Thị trường trọng điểm</p>
+          <p class="text-xs text-slate-400 mt-1">Mỹ, EU, Trung Quốc, Nhật, Hàn, Ấn Độ, Thái Lan</p>
+        </div>
+
+        <div class="p-6 sm:p-8">
+          <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">15<span class="text-hcargo-red">+</span></p>
+          <p class="text-sm font-semibold text-slate-200 mt-2">Hãng tàu đối tác trực tiếp</p>
+          <p class="text-xs text-slate-400 mt-1">Maersk, MSC, CMA CGM, COSCO, ONE, Evergreen...</p>
+        </div>
+
+        <div class="p-6 sm:p-8">
+          <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">&lt; 30<span class="text-hcargo-red text-2xl"> phút</span></p>
+          <p class="text-sm font-semibold text-slate-200 mt-2">Phản hồi báo giá & lịch tàu</p>
+          <p class="text-xs text-slate-400 mt-1">Kiểm tra ETD/ETA & chỗ trống (Space) nhanh chóng</p>
+        </div>
+
+        <div class="p-6 sm:p-8">
+          <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">100<span class="text-hcargo-red">%</span></p>
+          <p class="text-sm font-semibold text-slate-200 mt-2">Minh bạch Local Charges</p>
+          <p class="text-xs text-slate-400 mt-1">Báo giá trọn gói rõ ràng, không phát sinh chi phí ẩn</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TẦNG 3: HỒ SƠ CHUYÊN MÔN & TRIẾT LÝ PHỤC VỤ (NỀN TRẮNG SẠCH)          -->
+  <!-- ===================================================================== -->
+  <section id="profile" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <div class="lg:col-span-5 space-y-4">
+          <div class="inline-flex items-center gap-2.5">
+            <span class="w-6 h-[2px] bg-hcargo-red"></span>
+            <span class="text-xs font-bold tracking-[0.16em] text-hcargo-red uppercase">Hồ sơ chuyên viên</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-hcargo-navy leading-tight">
+            Đồng hành cùng chủ hàng tối ưu chuỗi cung ứng Xuất Nhập Khẩu
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Tại <a href="https://www.hcargovn.com/vi" target="_blank" rel="noopener" class="text-hcargo-navy font-bold underline decoration-hcargo-red/60 hover:text-hcargo-red">H-Cargo International Logistics</a>, tôi không chỉ báo một mức giá cước đơn thuần — mà giúp doanh nghiệp lựa chọn phương án vận chuyển an toàn, đúng tiến độ giao hàng (Lead-time) và tối ưu tổng chi phí đến tận kho người nhận.
+          </p>
+
+          <!-- Nút kết nối nhanh trực tiếp -->
+          <div class="pt-3 flex flex-wrap gap-2.5">
+            <a href="https://zalo.me/0937925607" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-100 hover:bg-hcargo-navy hover:text-white text-hcargo-navy text-sm font-semibold transition-colors">
+              <span>Zalo: 0937 925 607</span>
+            </a>
+            <a href="mailto:ryan.nguyen@hcargovn.com" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-100 hover:bg-hcargo-navy hover:text-white text-hcargo-navy text-sm font-semibold transition-colors">
+              <span>ryan.nguyen@hcargovn.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/trung-nghi-ryan-nguyen-b28244384" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-100 hover:bg-hcargo-navy hover:text-white text-hcargo-navy text-sm font-semibold transition-colors">
+              <span>LinkedIn Profile ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-5">
+          <div class="p-6 rounded-2xl border border-slate-200 bg-hcargo-cream/60">
+            <div class="w-10 h-10 rounded-lg bg-hcargo-navy text-white flex items-center justify-center font-extrabold text-sm mb-4">01</div>
+            <h3 class="font-bold text-hcargo-navy text-lg mb-2">Am hiểu đặc thù hàng hóa</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Tư vấn chuyên sâu quy cách đóng gói, kiểm dịch thực vật, hun trùng cho hàng Nông sản và lịch cắt hàng (Cut-off) chuẩn xác cho hàng Dệt may xuất khẩu.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-slate-200 bg-hcargo-cream/60">
+            <div class="w-10 h-10 rounded-lg bg-hcargo-red text-white flex items-center justify-center font-extrabold text-sm mb-4">02</div>
+            <h3 class="font-bold text-hcargo-navy text-lg mb-2">Kiểm soát rủi ro chứng từ</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Rà soát kỹ bộ chứng từ Invoice, Packing List, Bill of Lading, C/O trước khi phát hành để tránh phát sinh phí chỉnh sửa hay lưu bãi (DEM/DET) tại cảng đích.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-slate-200 bg-hcargo-cream/60">
+            <div class="w-10 h-10 rounded-lg bg-hcargo-navy text-white flex items-center justify-center font-extrabold text-sm mb-4">03</div>
+            <h3 class="font-bold text-hcargo-navy text-lg mb-2">Tư duy "Think Big – Do Simple"</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Đơn giản hóa quy trình làm việc cho chủ hàng thông qua đầu mối liên hệ 1-1 xuyên suốt 24/7 từ lúc lấy rỗng đến khi thông quan giao hàng.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TẦNG 4: HAI TRỤ CỘT GIẢI PHÁP CỐT LÕI (2 THẺ LỚN ĐỐI XỨNG)            -->
+  <!-- ===================================================================== -->
+  <section id="pillars" class="pb-16 lg:pb-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <div class="inline-flex items-center gap-2.5 mb-3">
+          <span class="w-6 h-[2px] bg-hcargo-red"></span>
+          <span class="text-xs font-bold tracking-[0.16em] text-hcargo-red uppercase">Thị trường & Trụ cột chính</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-hcargo-navy">
+          Hai mũi nhọn vận tải đường biển Quốc tế
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        
+        <!-- Trụ cột 1: EXPORT OCEAN -->
+        <div class="card-hover rounded-2xl border border-slate-200 bg-white p-7 sm:p-9 relative overflow-hidden">
+          <div class="absolute top-0 inset-x-0 h-1.5 bg-hcargo-red"></div>
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <span class="inline-block bg-rose-50 text-hcargo-red text-xs font-extrabold tracking-wider uppercase px-3 py-1.5 rounded-md">
+              EXPORT OCEAN · HÀNG XUẤT KHẨU
+            </span>
+            <span class="text-xs font-semibold text-slate-400">FCL · LCL · REEFER</span>
+          </div>
+
+          <h3 class="text-2xl font-extrabold text-hcargo-navy mb-3">
+            Cước biển Xuất khẩu Nông sản & Dệt may đi Mỹ, EU & Châu Á
+          </h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+            Cung cấp giá cước hợp đồng trực tiếp với các hãng tàu lớn từ cảng Cát Lái, Cái Mép, Hải Phòng, Đà Nẵng đi toàn cầu, đảm bảo giữ chỗ mùa cao điểm (Peak Season).
+          </p>
+
+          <div class="space-y-3 border-t border-slate-100 pt-5 text-sm text-slate-700">
+            <div class="flex items-start gap-3">
+              <span class="text-hcargo-red font-bold mt-0.5">✓</span>
+              <span><strong>Mặt hàng thế mạnh:</strong> Cà phê, hồ tiêu, hạt điều, gạo, trái cây chế biến, hàng may mặc, vải sợi, giày dép, đồ gỗ nội thất.</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-hcargo-red font-bold mt-0.5">✓</span>
+              <span><strong>Tuyến chủ lực:</strong> Bờ Tây & Bờ Đông Mỹ (USWC/USEC), Châu Âu (Rotterdam, Hamburg, Antwerp), Trung Quốc, Nhật Bản, Hàn Quốc, Ấn Độ, Thái Lan.</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-hcargo-red font-bold mt-0.5">✓</span>
+              <span><strong>Hỗ trợ đi kèm:</strong> Khai báo AMS/ISF (hàng đi Mỹ), ENS (hàng đi EU), kiểm dịch thực vật, hun trùng và cấp C/O ưu đãi.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trụ cột 2: IMPORT OCEAN & CUSTOMS -->
+        <div class="card-hover rounded-2xl border border-slate-200 bg-white p-7 sm:p-9 relative overflow-hidden">
+          <div class="absolute top-0 inset-x-0 h-1.5 bg-hcargo-navy"></div>
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <span class="inline-block bg-slate-100 text-hcargo-navy text-xs font-extrabold tracking-wider uppercase px-3 py-1.5 rounded-md">
+              IMPORT & CUSTOMS · HÀNG NHẬP KHẨU
+            </span>
+            <span class="text-xs font-semibold text-slate-400">EXW · FOB · CIF · DDP</span>
+          </div>
+
+          <h3 class="text-2xl font-extrabold text-hcargo-navy mb-3">
+            Vận chuyển Nhập khẩu Nội Á & Thủ tục Hải quan trọn gói
+          </h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+            Mạng lưới đại lý mạnh tại Trung Quốc, Hàn Quốc, Nhật Bản, Ấn Độ và Thái Lan giúp thu gom hàng tận xưởng (EXW/FOB), vận chuyển về Việt Nam và thông quan nhanh trong ngày.
+          </p>
+
+          <div class="space-y-3 border-t border-slate-100 pt-5 text-sm text-slate-700">
+            <div class="flex items-start gap-3">
+              <span class="text-hcargo-navy font-bold mt-0.5">✓</span>
+              <span><strong>Mặt hàng thế mạnh:</strong> Nguyên phụ liệu dệt may, vải cuộn, máy móc thiết bị, linh kiện công nghiệp, hóa chất, bao bì và hàng tiêu dùng.</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-hcargo-navy font-bold mt-0.5">✓</span>
+              <span><strong>Tối ưu thuế nhập khẩu:</strong> Kiểm tra tính hợp lệ của C/O Form E, Form D, Form AK, Form AJ/VJ, Form AI trước khi hàng cập cảng để hưởng thuế suất 0%.</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-hcargo-navy font-bold mt-0.5">✓</span>
+              <span><strong>Giao nhận Door-to-Door:</strong> Kết hợp xe đầu kéo container & xe tải giao hàng thẳng về nhà máy tại TP.HCM, Bình Dương, Đồng Nai, Long An, Tây Ninh.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TẦNG 5: ONE-STOP SERVICE — HỆ SINH THÁI 6 DỊCH VỤ (NỀN KEM NHẠT)      -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-16 lg:py-24 bg-hcargo-cream border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <div class="inline-flex items-center gap-2.5 mb-3">
+          <span class="w-6 h-[2px] bg-hcargo-red"></span>
+          <span class="text-xs font-bold tracking-[0.16em] text-hcargo-red uppercase">One-Stop Service</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-hcargo-navy">
+          Hệ sinh thái dịch vụ Logistics toàn diện
+        </h2>
+        <p class="text-slate-600 mt-3 text-base">
+          Giải pháp khép kín từ kho người gửi đến kho người nhận, giúp doanh nghiệp tiết kiệm thời gian điều phối nhiều nhà cung cấp.
+        </p>
+      </div>
+
+      <!-- Lưới 6 thẻ 3x2 (Trên mobile 1 cột, tablet 2 cột, desktop 3 cột) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Dịch vụ 1 -->
+        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-rose-50 text-hcargo-red flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M14 7h7v7"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-hcargo-navy mb-3">Cước biển Quốc tế (FCL & LCL)</h3>
+            <ul class="space-y-2 text-sm text-slate-600 mb-6">
+              <li>• Hàng nguyên container (20'DC, 40'DC, 40'HC, 40'RF)</li>
+              <li>• Hàng lẻ ghép container (LCL) lịch tàu hàng tuần</li>
+              <li>• Linh hoạt đa tuyến đi Mỹ, EU và Nội Á</li>
+            </ul>
+          </div>
+          <button onclick="openServiceModal(0)" class="inline-flex items-center gap-1.5 text-sm font-bold text-hcargo-red hover:text-hcargo-navy transition-colors">
+            <span>Xem chi tiết</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Dịch vụ 2 -->
+        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-slate-100 text-hcargo-navy flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-hcargo-navy mb-3">Thủ tục Hải quan & Xin C/O</h3>
+            <ul class="space-y-2 text-sm text-slate-600 mb-6">
+              <li>• Khai báo hải quan loại hình Kinh doanh, Gia công, SXXK</li>
+              <li>• Tư vấn áp mã HS Code chuẩn xác, giảm thiểu tham vấn giá</li>
+              <li>• Dịch vụ xin C/O các Form (B, D, E, AK, AJ, VJ, EUR.1...)</li>
+            </ul>
+          </div>
+          <button onclick="openServiceModal(1)" class="inline-flex items-center gap-1.5 text-sm font-bold text-hcargo-red hover:text-hcargo-navy transition-colors">
+            <span>Xem chi tiết</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Dịch vụ 3 -->
+        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-rose-50 text-hcargo-red flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 17h8M8 17a2 2 0 11-4 0 2 2 0 014 0zm8 0a2 2 0 104 0 2 2 0 00-4 0zM3 9h13l4 4v4H3V9z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-hcargo-navy mb-3">Vận tải Nội địa (Trucking)</h3>
+            <ul class="space-y-2 text-sm text-slate-600 mb-6">
+              <li>• Đội xe đầu kéo container & xe tải từ 1.5T – 15T</li>
+              <li>• Vận chuyển từ các KCN miền Nam/Bắc ra cảng</li>
+              <li>• Kết hợp sà lan đường thủy tối ưu chi phí hàng nặng</li>
+            </ul>
+          </div>
+          <button onclick="openServiceModal(2)" class="inline-flex items-center gap-1.5 text-sm font-bold text-hcargo-red hover:text-hcargo-navy transition-colors">
+            <span>Xem chi tiết</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Dịch vụ 4 -->
+        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-slate-100 text-hcargo-navy flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-hcargo-navy mb-3">Tư vấn Incoterms 2020</h3>
+            <ul class="space-y-2 text-sm text-slate-600 mb-6">
+              <li>• Phân tích điểm chuyển giao rủi ro & chi phí (FOB, CIF, EXW, DDP)</li>
+              <li>• Tư vấn điều khoản giao hàng trên hợp đồng ngoại thương</li>
+              <li>• Hỗ trợ chứng từ thanh toán quốc tế L/C, T/T</li>
+            </ul>
+          </div>
+          <button onclick="openServiceModal(3)" class="inline-flex items-center gap-1.5 text-sm font-bold text-hcargo-red hover:text-hcargo-navy transition-colors">
+            <span>Xem chi tiết</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Dịch vụ 5 -->
+        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-rose-50 text-hcargo-red flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-hcargo-navy mb-3">Kiểm dịch & Hun trùng</h3>
+            <ul class="space-y-2 text-sm text-slate-600 mb-6">
+              <li>• Đăng ký Kiểm dịch thực vật (Phytosanitary) cho Nông sản</li>
+              <li>• Hun trùng (Fumigation) theo tiêu chuẩn ISPM 15</li>
+              <li>• Kiểm tra chất lượng, giám định hàng hóa tại cảng</li>
+            </ul>
+          </div>
+          <button onclick="openServiceModal(4)" class="inline-flex items-center gap-1.5 text-sm font-bold text-hcargo-red hover:text-hcargo-navy transition-colors">
+            <span>Xem chi tiết</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Dịch vụ 6 -->
+        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-slate-100 text-hcargo-navy flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-hcargo-navy mb-3">Bảo hiểm & Quản trị Rủi ro</h3>
+            <ul class="space-y-2 text-sm text-slate-600 mb-6">
+              <li>• Bảo hiểm hàng hóa vận chuyển đường biển (ICC A/B/C)</li>
+              <li>• Xin miễn phí lưu container/lưu bãi (Free DEM/DET)</li>
+              <li>• Xử lý nhanh sự cố rớt tàu (Roll) hoặc kẹt cảng</li>
+            </ul>
+          </div>
+          <button onclick="openServiceModal(5)" class="inline-flex items-center gap-1.5 text-sm font-bold text-hcargo-red hover:text-hcargo-navy transition-colors">
+            <span>Xem chi tiết</span>
+            <span>→</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TẦNG 6: NĂNG LỰC CHUYÊN SÂU & CÔNG CỤ TRA CỨU INCOTERMS (NỀN TỐI)     -->
+  <!-- ===================================================================== -->
+  <section id="capabilities" class="py-16 lg:py-24 bg-hcargo-navy text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <div class="inline-flex items-center gap-2.5 mb-3">
+          <span class="w-6 h-[2px] bg-hcargo-red"></span>
+          <span class="text-xs font-bold tracking-[0.16em] text-rose-400 uppercase">Năng lực cốt lõi</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+          Giải quyết bài toán thực tế cho doanh nghiệp Xuất Nhập Khẩu
+        </h2>
+      </div>
+
+      <!-- 3 Thẻ năng lực trên nền xanh navy trong suốt -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-14">
+        <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-7">
+          <span class="inline-block text-hcargo-red font-extrabold text-sm tracking-wider uppercase mb-3">01 · NÔNG SẢN & HÀNG LẠNH</span>
+          <h3 class="text-xl font-bold text-white mb-3">Kiểm soát nhiệt độ & Thông gió</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Đảm bảo cấp container sạch, đạt chuẩn thực phẩm (Food-grade), cài đặt thông số thông gió (Ventilation) và độ ẩm chuẩn xác cho cà phê, tiêu, điều tránh hấp hơi ẩm mốc trên biển.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-7">
+          <span class="inline-block text-hcargo-red font-extrabold text-sm tracking-wider uppercase mb-3">02 · DỆT MAY & DA GIÀY</span>
+          <h3 class="text-xl font-bold text-white mb-3">Chuẩn xác lịch cắt máng (Cut-off)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Đáp ứng tiến độ giao hàng khắt khe của các nhãn hàng thời trang Mỹ/EU. Hỗ trợ giao hàng nhanh nguyên phụ liệu từ Trung Quốc/Hàn Quốc về kịp chuyền sản xuất.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-7">
+          <span class="inline-block text-hcargo-red font-extrabold text-sm tracking-wider uppercase mb-3">03 · TỐI ƯU PHỤ PHÍ & DEM/DET</span>
+          <h3 class="text-xl font-bold text-white mb-3">Đàm phán Free-time linh hoạt</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Hỗ trợ xin gia hạn thời gian miễn phí lưu container tại cảng đích (14–21 ngày kết hợp) giúp đối tác nhập khẩu có đủ thời gian thông quan mà không tốn phí phạt.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tiện ích giá trị gia tăng cho chủ hàng: Tra cứu nhanh Incoterms 2020 -->
+      <div class="rounded-2xl bg-hcargo-dark border border-white/15 p-6 sm:p-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-white/10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Tiện ích hỗ trợ chủ hàng</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mt-1">Tra cứu nhanh Trách nhiệm & Rủi ro Incoterms 2020</h3>
+          </div>
+          <!-- Các nút chọn điều kiện Incoterms -->
+          <div class="flex flex-wrap gap-2" id="incoterm-tabs">
+            <button type="button" onclick="selectIncoterm('EXW')" data-term="EXW" class="incoterm-btn px-4 py-2 rounded-lg text-sm font-bold bg-white/10 text-slate-200 hover:bg-white/20 transition-colors">EXW</button>
+            <button type="button" onclick="selectIncoterm('FOB')" data-term="FOB" class="incoterm-btn px-4 py-2 rounded-lg text-sm font-bold bg-hcargo-red text-white transition-colors">FOB</button>
+            <button type="button" onclick="selectIncoterm('CIF')" data-term="CIF" class="incoterm-btn px-4 py-2 rounded-lg text-sm font-bold bg-white/10 text-slate-200 hover:bg-white/20 transition-colors">CIF</button>
+            <button type="button" onclick="selectIncoterm('DDP')" data-term="DDP" class="incoterm-btn px-4 py-2 rounded-lg text-sm font-bold bg-white/10 text-slate-200 hover:bg-white/20 transition-colors">DDP</button>
+          </div>
+        </div>
+
+        <div id="incoterm-content" class="pt-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+          <!-- Nội dung mặc định: FOB -->
+          <div class="bg-white/[0.03] p-4 rounded-xl border border-white/10">
+            <p class="text-xs text-slate-400 uppercase font-bold mb-1">Điều kiện giao hàng</p>
+            <p class="text-base font-bold text-white" id="term-title">FOB — Free On Board (Giao hàng lên tàu)</p>
+            <p class="text-slate-300 mt-2 leading-relaxed" id="term-desc">Người bán hoàn thành nghĩa vụ khi hàng đã được xếp an toàn lên boong tàu tại cảng bốc hàng (POL) do người mua chỉ định.</p>
+          </div>
+          <div class="bg-white/[0.03] p-4 rounded-xl border border-white/10">
+            <p class="text-xs text-slate-400 uppercase font-bold mb-1">Phân chia chi phí & Cước biển</p>
+            <p class="text-slate-200 leading-relaxed" id="term-cost"><strong>Người bán:</strong> Chịu phí Trucking nội địa, Local Charges đầu xuất & Hải quan xuất khẩu.<br><strong>Người mua:</strong> Đặt booking tàu, trả cước biển quốc tế (Ocean Freight) & bảo hiểm.</p>
+          </div>
+          <div class="bg-white/[0.03] p-4 rounded-xl border border-white/10">
+            <p class="text-xs text-rose-400 uppercase font-bold mb-1">Lời khuyên từ Ryan Nguyen</p>
+            <p class="text-slate-200 leading-relaxed" id="term-tip">Doanh nghiệp Việt Nam nhập khẩu theo giá FOB sẽ chủ động kiểm soát được lịch tàu và tránh bị đại lý nước ngoài thu phí Local Charges đầu nhập quá cao.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TẦNG 7: TUYẾN VẬN CHUYỂN TRỌNG ĐIỂM & CASE STUDY (NỀN TRẮNG)          -->
+  <!-- ===================================================================== -->
+  <section id="routes" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="inline-flex items-center gap-2.5 mb-3">
+            <span class="w-6 h-[2px] bg-hcargo-red"></span>
+            <span class="text-xs font-bold tracking-[0.16em] text-hcargo-red uppercase">Tuyến vận chuyển trọng điểm</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-hcargo-navy">
+            Các tuyến hàng thế mạnh & Hồ sơ vận chuyển
+          </h2>
+        </div>
+
+        <!-- Bộ lọc tuyến hàng -->
+        <div class="flex flex-wrap gap-2" id="route-filters">
+          <button type="button" onclick="filterRoutes('all')" data-filter="all" class="route-filter-btn px-4 py-2 rounded-lg text-sm font-bold bg-hcargo-navy text-white transition-colors">Tất cả tuyến (6)</button>
+          <button type="button" onclick="filterRoutes('us-eu')" data-filter="us-eu" class="route-filter-btn px-4 py-2 rounded-lg text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors">Mỹ & Châu Âu</button>
+          <button type="button" onclick="filterRoutes('asia')" data-filter="asia" class="route-filter-btn px-4 py-2 rounded-lg text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors">Nội Á (CN/JP/KR/IN/TH)</button>
+        </div>
+      </div>
+
+      <!-- Lưới 6 thẻ tuyến hàng (Giống lưới dự án của sếp với nhãn đỏ góc trái) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7" id="routes-grid">
+        
+        <!-- Tuyến 1: Mỹ -->
+        <article data-category="us-eu" class="route-card card-hover rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-44 bg-gradient-to-br from-hcargo-navy via-[#0a3d62] to-hcargo-dark p-5 flex flex-col justify-between">
+              <span class="self-start bg-hcargo-red text-white text-[11px] font-extrabold tracking-wider uppercase px-3 py-1 rounded">
+                EXPORT · HOA KỲ (USA)
+              </span>
+              <div>
+                <p class="text-xs text-sky-300 font-semibold uppercase tracking-wider">Trans-Pacific Service</p>
+                <h3 class="text-white font-extrabold text-xl mt-0.5">Cát Lái / Cái Mép → Los Angeles & Long Beach</h3>
+              </div>
+            </div>
+            <div class="p-6 space-y-3">
+              <div class="flex items-center justify-between text-xs font-semibold text-slate-500 border-b border-slate-100 pb-3">
+                <span>Thời gian (T/T): <strong class="text-hcargo-navy">18 – 23 ngày</strong></span>
+                <span>Tần suất: <strong class="text-hcargo-navy">4 chuyến/tuần</strong></span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                <strong>Hàng hóa tiêu biểu:</strong> Hàng dệt may xuất khẩu, giày dép, hạt điều, cà phê nhân. Hỗ trợ khai báo AMS & ISF 10+2 đúng hạn 24h trước giờ tàu chạy.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="prefillQuote('Xuất khẩu (Export)', 'Cát Lái / Cái Mép, Việt Nam', 'Los Angeles / Long Beach, USA', 'Dệt may / Nông sản')" class="w-full py-2.5 px-4 rounded-lg border border-hcargo-navy text-hcargo-navy hover:bg-hcargo-navy hover:text-white font-bold text-sm transition-colors">
+              Hỏi giá tuyến Mỹ này →
+            </button>
+          </div>
+        </article>
+
+        <!-- Tuyến 2: EU -->
+        <article data-category="us-eu" class="route-card card-hover rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-44 bg-gradient-to-br from-[#0b1c2c] via-hcargo-navy to-[#134e6f] p-5 flex flex-col justify-between">
+              <span class="self-start bg-hcargo-red text-white text-[11px] font-extrabold tracking-wider uppercase px-3 py-1 rounded">
+                EXPORT · CHÂU ÂU (EU)
+              </span>
+              <div>
+                <p class="text-xs text-sky-300 font-semibold uppercase tracking-wider">Asia – North Europe</p>
+                <h3 class="text-white font-extrabold text-xl mt-0.5">Cái Mép / Hải Phòng → Rotterdam & Hamburg</h3>
+              </div>
+            </div>
+            <div class="p-6 space-y-3">
+              <div class="flex items-center justify-between text-xs font-semibold text-slate-500 border-b border-slate-100 pb-3">
+                <span>Thời gian (T/T): <strong class="text-hcargo-navy">28 – 34 ngày</strong></span>
+                <span>Tần suất: <strong class="text-hcargo-navy">3 chuyến/tuần</strong></span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                <strong>Hàng hóa tiêu biểu:</strong> Cà phê Robusta/Arabica, hồ tiêu, hàng may mặc hưởng ưu đãi EVFTA (EUR.1 / REX). Hỗ trợ khai ENS và xin miễn lưu cont dài ngày.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="prefillQuote('Xuất khẩu (Export)', 'Cái Mép / Hải Phòng, Việt Nam', 'Rotterdam / Hamburg, EU', 'Cà phê / Hồ tiêu / Dệt may')" class="w-full py-2.5 px-4 rounded-lg border border-hcargo-navy text-hcargo-navy hover:bg-hcargo-navy hover:text-white font-bold text-sm transition-colors">
+              Hỏi giá tuyến Châu Âu này →
+            </button>
+          </div>
+        </article>
+
+        <!-- Tuyến 3: Trung Quốc -->
+        <article data-category="asia" class="route-card card-hover rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-44 bg-gradient-to-br from-hcargo-navy via-[#1e3a5f] to-[#0b1c2c] p-5 flex flex-col justify-between">
+              <span class="self-start bg-hcargo-red text-white text-[11px] font-extrabold tracking-wider uppercase px-3 py-1 rounded">
+                IMPORT / EXPORT · TRUNG QUỐC
+              </span>
+              <div>
+                <p class="text-xs text-sky-300 font-semibold uppercase tracking-wider">Intra-Asia Express</p>
+                <h3 class="text-white font-extrabold text-xl mt-0.5">Shanghai / Ningbo / Shenzhen ↔ Cát Lái & Hải Phòng</h3>
+              </div>
+            </div>
+            <div class="p-6 space-y-3">
+              <div class="flex items-center justify-between text-xs font-semibold text-slate-500 border-b border-slate-100 pb-3">
+                <span>Thời gian (T/T): <strong class="text-hcargo-navy">3 – 7 ngày</strong></span>
+                <span>Tần suất: <strong class="text-hcargo-navy">Hàng ngày</strong></span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                <strong>Hàng hóa tiêu biểu:</strong> Nhập khẩu vải cuộn, nguyên phụ liệu dệt may, máy móc (C/O Form E); Xuất khẩu trái cây chế biến, tinh bột sắn, nông sản.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="prefillQuote('Nhập khẩu (Import)', 'Shanghai / Ningbo, China', 'Cát Lái / Hải Phòng, Việt Nam', 'Nguyên phụ liệu dệt may')" class="w-full py-2.5 px-4 rounded-lg border border-hcargo-navy text-hcargo-navy hover:bg-hcargo-navy hover:text-white font-bold text-sm transition-colors">
+              Hỏi giá tuyến Trung Quốc này →
+            </button>
+          </div>
+        </article>
+
+        <!-- Tuyến 4: Nhật Bản & Hàn Quốc -->
+        <article data-category="asia" class="route-card card-hover rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-44 bg-gradient-to-br from-[#0b1c2c] via-[#10375c] to-hcargo-navy p-5 flex flex-col justify-between">
+              <span class="self-start bg-hcargo-red text-white text-[11px] font-extrabold tracking-wider uppercase px-3 py-1 rounded">
+                EXPORT / IMPORT · NHẬT BẢN & HÀN QUỐC
+              </span>
+              <div>
+                <p class="text-xs text-sky-300 font-semibold uppercase tracking-wider">Northeast Asia Corridor</p>
+                <h3 class="text-white font-extrabold text-xl mt-0.5">Cát Lái / Hải Phòng ↔ Tokyo / Osaka / Busan</h3>
+              </div>
+            </div>
+            <div class="p-6 space-y-3">
+              <div class="flex items-center justify-between text-xs font-semibold text-slate-500 border-b border-slate-100 pb-3">
+                <span>Thời gian (T/T): <strong class="text-hcargo-navy">5 – 9 ngày</strong></span>
+                <span>Tần suất: <strong class="text-hcargo-navy">5 chuyến/tuần</strong></span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                <strong>Hàng hóa tiêu biểu:</strong> Xuất khẩu hàng gia công may mặc, nông sản chế biến; Nhập khẩu vải kỹ thuật, linh kiện, máy móc với C/O Form VJ, AJ, VK, AK.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="prefillQuote('Xuất khẩu (Export)', 'Cát Lái, Việt Nam', 'Tokyo / Busan', 'Dệt may / Nông sản')" class="w-full py-2.5 px-4 rounded-lg border border-hcargo-navy text-hcargo-navy hover:bg-hcargo-navy hover:text-white font-bold text-sm transition-colors">
+              Hỏi giá tuyến Nhật / Hàn này →
+            </button>
+          </div>
+        </article>
+
+        <!-- Tuyến 5: Ấn Độ -->
+        <article data-category="asia" class="route-card card-hover rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-44 bg-gradient-to-br from-hcargo-navy via-[#0e4268] to-[#0b1c2c] p-5 flex flex-col justify-between">
+              <span class="self-start bg-hcargo-red text-white text-[11px] font-extrabold tracking-wider uppercase px-3 py-1 rounded">
+                EXPORT / IMPORT · ẤN ĐỘ (INDIA)
+              </span>
+              <div>
+                <p class="text-xs text-sky-300 font-semibold uppercase tracking-wider">Vietnam – India Direct</p>
+                <h3 class="text-white font-extrabold text-xl mt-0.5">Cát Lái ↔ Nhava Sheva / Mundra / Chennai</h3>
+              </div>
+            </div>
+            <div class="p-6 space-y-3">
+              <div class="flex items-center justify-between text-xs font-semibold text-slate-500 border-b border-slate-100 pb-3">
+                <span>Thời gian (T/T): <strong class="text-hcargo-navy">9 – 14 ngày</strong></span>
+                <span>Tần suất: <strong class="text-hcargo-navy">3 chuyến/tuần</strong></span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                <strong>Hàng hóa tiêu biểu:</strong> Xuất khẩu hồ tiêu, quế hồi, cà phê, sợi dệt; Nhập khẩu bông sợi, nguyên liệu dệt nhuộm, dược phẩm (hỗ trợ C/O Form AI).
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="prefillQuote('Xuất khẩu (Export)', 'Cát Lái, Việt Nam', 'Nhava Sheva / Mundra, India', 'Nông sản / Sợi dệt')" class="w-full py-2.5 px-4 rounded-lg border border-hcargo-navy text-hcargo-navy hover:bg-hcargo-navy hover:text-white font-bold text-sm transition-colors">
+              Hỏi giá tuyến Ấn Độ này →
+            </button>
+          </div>
+        </article>
+
+        <!-- Tuyến 6: Thái Lan -->
+        <article data-category="asia" class="route-card card-hover rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-44 bg-gradient-to-br from-[#0b1c2c] via-hcargo-navy to-[#164e63] p-5 flex flex-col justify-between">
+              <span class="self-start bg-hcargo-red text-white text-[11px] font-extrabold tracking-wider uppercase px-3 py-1 rounded">
+                IMPORT / EXPORT · THÁI LAN (ASEAN)
+              </span>
+              <div>
+                <p class="text-xs text-sky-300 font-semibold uppercase tracking-wider">ASEAN Fast-Track</p>
+                <h3 class="text-white font-extrabold text-xl mt-0.5">Laem Chabang / Bangkok ↔ Cát Lái</h3>
+              </div>
+            </div>
+            <div class="p-6 space-y-3">
+              <div class="flex items-center justify-between text-xs font-semibold text-slate-500 border-b border-slate-100 pb-3">
+                <span>Thời gian (T/T): <strong class="text-hcargo-navy">2 – 3 ngày</strong></span>
+                <span>Tần suất: <strong class="text-hcargo-navy">4 chuyến/tuần</strong></span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                <strong>Hàng hóa tiêu biểu:</strong> Nhập khẩu hạt nhựa, phụ liệu dệt may, linh kiện, hàng tiêu dùng (C/O Form D thuế 0%); Xuất khẩu nông sản & bao bì.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="prefillQuote('Nhập khẩu (Import)', 'Laem Chabang, Thailand', 'Cát Lái, Việt Nam', 'Nguyên liệu / Hàng tiêu dùng')" class="w-full py-2.5 px-4 rounded-lg border border-hcargo-navy text-hcargo-navy hover:bg-hcargo-navy hover:text-white font-bold text-sm transition-colors">
+              Hỏi giá tuyến Thái Lan này →
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TẦNG 8A: QUY TRÌNH LÀM VIỆC 4 BƯỚC (NỀN KEM NHẠT)                     -->
+  <!-- ===================================================================== -->
+  <section id="process" class="py-16 lg:py-24 bg-hcargo-cream border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <div class="inline-flex items-center gap-2.5 mb-3">
+          <span class="w-6 h-[2px] bg-hcargo-red"></span>
+          <span class="text-xs font-bold tracking-[0.16em] text-hcargo-red uppercase">Quy trình triển khai</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-hcargo-navy">
+          4 Bước phối hợp đơn giản, minh bạch
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl border border-slate-200 p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-2xl font-extrabold text-hcargo-red">01</span>
+            <span class="w-8 h-[1px] bg-slate-200"></span>
+          </div>
+          <h3 class="text-lg font-bold text-hcargo-navy mb-2">Tiếp nhận thông tin lô hàng</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Ghi nhận cảng đi (POL), cảng đến (POD), tên hàng, trọng lượng/số lượng cont và thời gian dự kiến sẵn sàng hàng (Cargo Ready Date).
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-2xl font-extrabold text-hcargo-red">02</span>
+            <span class="w-8 h-[1px] bg-slate-200"></span>
+          </div>
+          <h3 class="text-lg font-bold text-hcargo-navy mb-2">Tư vấn tuyến & Gửi báo giá</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Đề xuất 2–3 phương án hãng tàu tối ưu về giá cước và thời gian hành trình kèm bảng kê Local Charges chi tiết trong vòng 30 phút.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-2xl font-extrabold text-hcargo-red">03</span>
+            <span class="w-8 h-[1px] bg-slate-200"></span>
+          </div>
+          <h3 class="text-lg font-bold text-hcargo-navy mb-2">Booking & Thủ tục Hải quan</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Cấp Booking Confirmation, điều xe đóng hàng/rút hàng, truyền tờ khai hải quan, kiểm dịch/hun trùng và phát hành Draft Bill kiểm tra trước.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-2xl font-extrabold text-hcargo-red">04</span>
+            <span class="w-8 h-[1px] bg-slate-200"></span>
+          </div>
+          <h3 class="text-lg font-bold text-hcargo-navy mb-2">Tracking & Bàn giao chứng từ</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Cập nhật trạng thái tàu chạy (ETD/ETA), phát hành Bill gốc / Telex Release / C/O và hỗ trợ đầu nhận cho đến khi hàng về kho an toàn.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TẦNG 8B: FORM NHẬN BÁO GIÁ ĐỔ THẲNG ZALO / WHATSAPP (NỀN XANH NAVY)   -->
+  <!-- ===================================================================== -->
+  <section id="quote-section" class="py-16 lg:py-24 bg-hcargo-navy text-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        
+        <!-- Cột trái: Thông tin liên hệ trực tiếp -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="inline-flex items-center gap-2.5">
+            <span class="w-6 h-[2px] bg-hcargo-red"></span>
+            <span class="text-xs font-bold tracking-[0.16em] text-rose-400 uppercase">Liên hệ & Nhận báo giá</span>
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+            Sẵn sàng báo giá cho lô hàng tiếp theo của bạn
+          </h2>
+
+          <p class="text-slate-300 text-base leading-relaxed">
+            Điền thông tin tuyến hàng bên cạnh và bấm chọn <strong class="text-white">Zalo</strong> hoặc <strong class="text-white">WhatsApp</strong> — hệ thống sẽ tự động tạo sẵn nội dung yêu cầu báo giá chuẩn chỉnh để gửi trực tiếp cho tôi.
+          </p>
+
+          <!-- Danh sách kênh liên hệ trực tiếp -->
+          <div class="space-y-4 pt-2 border-t border-white/10">
+            <div class="flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-lg bg-hcargo-red/20 text-rose-400 flex items-center justify-center shrink-0 font-bold">☎</span>
+              <div>
+                <p class="text-xs text-slate-400 uppercase font-semibold">Hotline / Zalo / WhatsApp</p>
+                <a href="tel:0937925607" class="text-white font-bold text-lg hover:text-rose-400 transition-colors">0937 925 607</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-lg bg-white/10 text-sky-300 flex items-center justify-center shrink-0 font-bold">✉</span>
+              <div>
+                <p class="text-xs text-slate-400 uppercase font-semibold">Email công việc</p>
+                <a href="mailto:ryan.nguyen@hcargovn.com" class="text-white font-bold text-base hover:text-sky-300 transition-colors">ryan.nguyen@hcargovn.com</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-lg bg-white/10 text-sky-300 flex items-center justify-center shrink-0 font-bold">in</span>
+              <div>
+                <p class="text-xs text-slate-400 uppercase font-semibold">LinkedIn</p>
+                <a href="https://www.linkedin.com/in/trung-nghi-ryan-nguyen-b28244384" target="_blank" rel="noopener" class="text-slate-200 text-sm hover:text-white underline">linkedin.com/in/trung-nghi-ryan-nguyen-b28244384</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <span class="w-9 h-9 rounded-lg bg-white/10 text-sky-300 flex items-center justify-center shrink-0 font-bold">⌂</span>
+              <div>
+                <p class="text-xs text-slate-400 uppercase font-semibold">Văn phòng H-Cargo International Logistics</p>
+                <p class="text-slate-200 text-sm">Phường Thạnh Mỹ Tây, TP. Hồ Chí Minh, Việt Nam</p>
+                <a href="https://www.hcargovn.com/vi" target="_blank" rel="noopener" class="text-xs text-rose-400 hover:underline font-semibold mt-0.5 inline-block">Website: www.hcargovn.com/vi ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cột phải: Biểu mẫu báo giá thông minh mở thẳng Zalo / WhatsApp -->
+        <div class="lg:col-span-7">
+          <form id="freight-quote-form" class="bg-white text-slate-900 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-5">
+            <div class="border-b border-slate-100 pb-4">
+              <h3 class="text-xl font-extrabold text-hcargo-navy">Phiếu yêu cầu báo giá cước vận chuyển</h3>
+              <p class="text-xs text-slate-500 mt-1">Thông tin của bạn sẽ được định dạng tự động và chuyển thẳng sang Zalo / WhatsApp của Ryan Nguyen.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="q-name" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Tên liên hệ / Công ty *</label>
+                <input type="text" id="q-name" required placeholder="VD: Anh Minh - Công ty Nông sản ABC" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-hcargo-navy focus:ring-2 focus:ring-hcargo-navy/15" />
+              </div>
+
+              <div>
+                <label for="q-contact" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Số điện thoại / Email *</label>
+                <input type="text" id="q-contact" required placeholder="VD: 0909 xxx xxx / minh@abc.vn" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-hcargo-navy focus:ring-2 focus:ring-hcargo-navy/15" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="q-direction" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Loại hình vận chuyển</label>
+                <select id="q-direction" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-hcargo-navy">
+                  <option value="Xuất khẩu (Export)">Xuất khẩu (Export)</option>
+                  <option value="Nhập khẩu (Import)">Nhập khẩu (Import)</option>
+                  <option value="Hải quan & Trucking nội địa">Hải quan & Trucking nội địa</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="q-incoterm" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Điều kiện Incoterms</label>
+                <select id="q-incoterm" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-hcargo-navy">
+                  <option value="FOB">FOB (Free On Board)</option>
+                  <option value="CIF">CIF (Cost, Insurance & Freight)</option>
+                  <option value="EXW">EXW (Ex Works - Nhận tận xưởng)</option>
+                  <option value="DDP / DDU">DDP / DDU (Door-to-Door)</option>
+                  <option value="Chưa xác định (Cần tư vấn)">Chưa xác định (Cần tư vấn)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="q-pol" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Cảng đi (POL) / Nơi lấy hàng *</label>
+                <input type="text" id="q-pol" required placeholder="VD: Cát Lái / Cái Mép / Shanghai..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-hcargo-navy" />
+              </div>
+
+              <div>
+                <label for="q-pod" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Cảng đến (POD) / Nơi giao hàng *</label>
+                <input type="text" id="q-pod" required placeholder="VD: Los Angeles / Rotterdam / Busan..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-hcargo-navy" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="q-commodity" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Tên hàng hóa / HS Code</label>
+                <input type="text" id="q-commodity" placeholder="VD: Cà phê nhân, Vải cuộn, Máy móc..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-hcargo-navy" />
+              </div>
+
+              <div>
+                <label for="q-equipment" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Loại Container / Khối lượng</label>
+                <select id="q-equipment" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-hcargo-navy">
+                  <option value="1 x 20'DC">1 x 20'DC (Container khô 20 feet)</option>
+                  <option value="1 x 40'HC" selected>1 x 40'HC (Container cao 40 feet)</option>
+                  <option value="1 x 40'DC">1 x 40'DC (Container thường 40 feet)</option>
+                  <option value="1 x 40'RF (Container lạnh)">1 x 40'RF (Container lạnh)</option>
+                  <option value="Hàng lẻ LCL (Tính theo CBM/Tấn)">Hàng lẻ LCL (Tính theo CBM/Tấn)</option>
+                  <option value="Nhiều container (Số lượng lớn)">Nhiều container (Số lượng lớn)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="q-note" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Ghi chú thêm (Ngày dự kiến đi hàng, yêu cầu C/O, Hải quan...)</label>
+              <textarea id="q-note" rows="2" placeholder="VD: Hàng sẵn sàng tuần tới, cần báo giá kèm thủ tục hải quan & C/O Form E..." class="w-full px-3.5 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-hcargo-navy"></textarea>
+            </div>
+
+            <!-- Các nút gửi trực tiếp sang Zalo & WhatsApp -->
+            <div class="pt-2 space-y-3">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <!-- Nút 1: Mở thẳng Zalo -->
+                <button type="button" onclick="sendQuoteToZalo()" class="flex items-center justify-center gap-2.5 w-full bg-[#0068ff] hover:bg-[#0054cc] text-white font-bold py-3.5 px-5 rounded-xl shadow-md transition-all">
+                  <span class="px-1.5 py-0.5 bg-white text-[#0068ff] rounded text-xs font-extrabold">Zalo</span>
+                  <span>Gửi qua Zalo ngay</span>
+                </button>
+
+                <!-- Nút 2: Mở thẳng WhatsApp -->
+                <button type="button" onclick="sendQuoteToWhatsApp()" class="flex items-center justify-center gap-2.5 w-full bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold py-3.5 px-5 rounded-xl shadow-md transition-all">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                  </svg>
+                  <span>Gửi qua WhatsApp</span>
+                </button>
+              </div>
+
+              <!-- Nút phụ: Gửi qua Email công việc -->
+              <button type="button" onclick="sendQuoteToEmail()" class="w-full py-2.5 px-4 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-600 hover:text-hcargo-navy text-xs font-bold transition-colors">
+                Hoặc gửi trực tiếp qua Email (ryan.nguyen@hcargovn.com)
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- CHÂN TRANG (FOOTER - NỀN XANH ĐEN ĐẬM)                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-hcargo-dark border-t border-white/10 text-slate-400 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <svg class="w-8 h-8 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 22H25L20 32L12 22Z" fill="#da2128"/>
+          <path d="M27 12H41L36 24H29L32 17H25L27 12Z" fill="#da2128"/>
+          <path d="M27 29H35L30 42H40L38 48H22L27 29Z" fill="#da2128"/>
+          <path d="M44 26L52 38H38L41 33H45L41 26H44Z" fill="#da2128"/>
+        </svg>
+        <div>
+          <p class="text-white font-extrabold italic tracking-wider text-base">H-CARGO INTERNATIONAL LOGISTICS</p>
+          <p class="text-xs text-slate-400">Ryan Nguyen (Nguyễn Trung Nghị) — Sales Executive</p>
+        </div>
+      </div>
+
+      <div class="text-xs text-center md:text-right space-y-1">
+        <p>Hotline / Zalo / WhatsApp: <strong class="text-slate-200">0937 925 607</strong> · Email: <strong class="text-slate-200">ryan.nguyen@hcargovn.com</strong></p>
+        <p>© 2026 H-Cargo International Logistics. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- HỘP THOẠI CHI TIẾT DỊCH VỤ (MODAL) & THÔNG BÁO (TOAST)                -->
+  <!-- ===================================================================== -->
+  <div id="service-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+      <button type="button" onclick="closeServiceModal()" class="absolute top-4 right-4 w-9 h-9 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold">✕</button>
+      <span id="modal-badge" class="inline-block bg-rose-50 text-hcargo-red text-xs font-extrabold uppercase px-3 py-1 rounded mb-3">CHI TIẾT DỊCH VỤ</span>
+      <h3 id="modal-title" class="text-2xl font-extrabold text-hcargo-navy mb-3"></h3>
+      <p id="modal-desc" class="text-sm text-slate-600 leading-relaxed mb-4"></p>
+      <div class="bg-hcargo-cream rounded-xl p-4 border border-slate-200 mb-6">
+        <p class="text-xs font-bold text-hcargo-navy uppercase mb-2">Chứng từ & Lưu ý thực tế:</p>
+        <ul id="modal-list" class="space-y-1.5 text-sm text-slate-700"></ul>
+      </div>
+      <div class="flex justify-end gap-3">
+        <button type="button" onclick="closeServiceModal()" class="px-4 py-2.5 rounded-lg border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-50">Đóng</button>
+        <a href="#quote-section" onclick="closeServiceModal()" class="px-5 py-2.5 rounded-lg bg-hcargo-red hover:bg-hcargo-redHover text-white text-sm font-bold">Yêu cầu báo giá</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast thông báo (Thay thế hoàn toàn alert()) -->
+  <div id="toast-box" class="hidden fixed bottom-5 right-5 z-50 max-w-sm bg-hcargo-dark text-white border border-white/15 px-5 py-4 rounded-xl shadow-2xl flex items-start gap-3">
+    <span class="w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+    <div class="text-sm">
+      <p class="font-bold text-white" id="toast-title">Đã sao chép nội dung báo giá!</p>
+      <p class="text-xs text-slate-300 mt-1" id="toast-msg">Đang mở Zalo của Ryan Nguyen — bạn chỉ cần bấm Dán (Ctrl+V) và Gửi.</p>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT XỬ LÝ TƯƠNG TÁC & ĐỔ DỮ LIỆU ZALO / WHATSAPP               -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. Toggle Menu Mobile
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // 2. Dữ liệu tra cứu nhanh Incoterms 2020 (Tầng 6)
+    const incotermsData = {
+      EXW: {
+        title: 'EXW — Ex Works (Giao hàng tại xưởng)',
+        desc: 'Người bán giao hàng ngay tại kho/nhà máy của mình. Người mua chịu toàn bộ chi phí và rủi ro từ lúc bốc hàng lên xe, vận chuyển nội địa, làm hải quan xuất khẩu đến khi về kho đích.',
+        cost: '<strong>Người bán:</strong> Chỉ chuẩn bị hàng và đóng gói tại xưởng.<br><strong>Người mua:</strong> Chịu 100% chi phí vận tải, thủ tục hải quan 2 đầu và cước biển.',
+        tip: 'Khi nhập khẩu hàng từ Trung Quốc/Hàn Quốc theo giá EXW, H-Cargo sẽ thay bạn điều xe lấy hàng tận xưởng và làm hải quan xuất khẩu tại nước bạn.'
+      },
+      FOB: {
+        title: 'FOB — Free On Board (Giao hàng lên tàu)',
+        desc: 'Người bán hoàn thành nghĩa vụ khi hàng đã được xếp an toàn lên boong tàu tại cảng bốc hàng (POL) do người mua chỉ định.',
+        cost: '<strong>Người bán:</strong> Chịu phí Trucking nội địa, Local Charges đầu xuất & Hải quan xuất khẩu.<br><strong>Người mua:</strong> Đặt booking tàu, trả cước biển quốc tế (Ocean Freight) & bảo hiểm.',
+        tip: 'Doanh nghiệp Việt Nam nhập khẩu theo giá FOB sẽ chủ động kiểm soát được lịch tàu và tránh bị đại lý nước ngoài thu phí Local Charges đầu nhập quá cao.'
+      },
+      CIF: {
+        title: 'CIF — Cost, Insurance & Freight (Tiền hàng, Bảo hiểm & Cước tàu)',
+        desc: 'Người bán thuê tàu, trả cước biển và mua bảo hiểm tối thiểu (ICC C) đưa hàng tới cảng đích (POD), nhưng rủi ro chuyển sang người mua ngay khi hàng lên tàu tại cảng xuất.',
+        cost: '<strong>Người bán:</strong> Chịu chi phí đầu xuất, cước biển quốc tế và phí bảo hiểm.<br><strong>Người mua:</strong> Chịu phí Local Charges cảng đích, thuế & hải quan nhập khẩu.',
+        tip: 'Doanh nghiệp xuất khẩu nông sản/dệt may chào giá CIF giúp tăng lợi thế cạnh tranh với khách hàng nước ngoài; H-Cargo hỗ trợ giá cước tốt để bạn tối ưu biên lợi nhuận.'
+      },
+      DDP: {
+        title: 'DDP — Delivered Duty Paid (Giao hàng đã thông quan & nộp thuế)',
+        desc: 'Người bán chịu mọi chi phí và rủi ro để đưa hàng đến tận kho người mua tại nước nhập khẩu, bao gồm cả thủ tục hải quan và thuế nhập khẩu.',
+        cost: '<strong>Người bán:</strong> Chịu toàn bộ chi phí vận chuyển 2 đầu, thuế nhập khẩu & giao tận kho.<br><strong>Người mua:</strong> Chỉ việc nhận hàng tại kho của mình.',
+        tip: 'Phù hợp khi đối tác nước ngoài yêu cầu giao hàng trọn gói tận kho (Door-to-Door). Liên hệ trước để Ryan kiểm tra thuế suất và điều kiện nhập khẩu tại nước đích.'
+      }
+    };
+
+    function selectIncoterm(term) {
+      const data = incotermsData[term];
+      if (!data) return;
+      document.getElementById('term-title').textContent = data.title;
+      document.getElementById('term-desc').textContent = data.desc;
+      document.getElementById('term-cost').innerHTML = data.cost;
+      document.getElementById('term-tip').textContent = data.tip;
+
+      document.querySelectorAll('.incoterm-btn').forEach(btn => {
+        if (btn.dataset.term === term) {
+          btn.className = 'incoterm-btn px-4 py-2 rounded-lg text-sm font-bold bg-hcargo-red text-white transition-colors';
+        } else {
+          btn.className = 'incoterm-btn px-4 py-2 rounded-lg text-sm font-bold bg-white/10 text-slate-200 hover:bg-white/20 transition-colors';
+        }
+      });
+    }
+
+    // 3. Bộ lọc Tuyến vận chuyển (Tầng 7)
+    function filterRoutes(category) {
+      document.querySelectorAll('.route-filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.className = 'route-filter-btn px-4 py-2 rounded-lg text-sm font-bold bg-hcargo-navy text-white transition-colors';
+        } else {
+          btn.className = 'route-filter-btn px-4 py-2 rounded-lg text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors';
+        }
+      });
+
+      document.querySelectorAll('.route-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // 4. Điền tự động thông tin tuyến vào Form báo giá khi bấm "Hỏi giá tuyến này"
+    function prefillQuote(direction, pol, pod, commodity) {
+      document.getElementById('q-direction').value = direction;
+      document.getElementById('q-pol').value = pol;
+      document.getElementById('q-pod').value = pod;
+      document.getElementById('q-commodity').value = commodity;
+      const quoteSection = document.getElementById('quote-section');
+      quoteSection.scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('q-name').focus(), 600);
+    }
+
+    // 5. Modal chi tiết 6 dịch vụ (Tầng 5)
+    const serviceDetails = [
+      {
+        title: 'Cước biển Quốc tế (FCL & LCL)',
+        desc: 'Cung cấp giải pháp vận tải đường biển nguyên container (FCL) và hàng lẻ (LCL) với hợp đồng giá trực tiếp từ các hãng tàu uy tín, đảm bảo chỗ ổn định cả trong mùa cao điểm.',
+        items: [
+          'Đa dạng vỏ container: 20\'DC, 40\'DC, 40\'HC, 40\'RF (Container lạnh).',
+          'Hỗ trợ kiểm tra lịch tàu ETD/ETA, cảng chuyển tải (Transshipment) và thời gian hành trình.',
+          'Minh bạch toàn bộ cước biển (O/F) và phụ phí Local Charges tại Việt Nam.'
+        ]
+      },
+      {
+        title: 'Thủ tục Hải quan & Xin C/O ưu đãi',
+        desc: 'Đại diện doanh nghiệp khai báo hải quan điện tử VNACCS/VCIS nhanh chóng, chính xác cho mọi loại hình xuất nhập khẩu kinh doanh, gia công, sản xuất xuất khẩu.',
+        items: [
+          'Bộ chứng từ cơ bản: Commercial Invoice, Packing List, Bill of Lading, Hợp đồng, C/O.',
+          'Tư vấn áp mã HS Code đúng bản chất hàng hóa để hưởng ưu đãi thuế quan FTA.',
+          'Hỗ trợ kiểm tra thực tế hàng hóa (kiểm hóa) tại cảng Cát Lái, Cái Mép, Hải Phòng.'
+        ]
+      },
+      {
+        title: 'Vận tải Nội địa (Trucking & Barge)',
+        desc: 'Điều phối xe đầu kéo container và xe tải thùng kín phục vụ đóng hàng tại kho xuất hoặc giao hàng tận nhà máy cho hàng nhập khẩu.',
+        items: [
+          'Phủ sóng các KCN trọng điểm: TP.HCM, Bình Dương, Đồng Nai, Long An, Bà Rịa - Vũng Tàu.',
+          'Theo dõi hành trình xe 24/7, đảm bảo hạ bãi đúng giờ Cut-off của hãng tàu.',
+          'Kết hợp vận tải sà lan tuyến ĐBSCL / Cái Mép – Cát Lái giúp giảm chi phí vận chuyển.'
+        ]
+      },
+      {
+        title: 'Tư vấn Incoterms 2020 & Chứng từ',
+        desc: 'Hỗ trợ bộ phận xuất nhập khẩu của doanh nghiệp rà soát điều khoản giao hàng trên hợp đồng ngoại thương để tránh bẫy chi phí và tranh chấp rủi ro.',
+        items: [
+          'So sánh hiệu quả chi phí giữa việc mua giá FOB và mua giá CIF.',
+          'Tư vấn phát hành Bill of Lading (Original Bill, Surrendered/Telex Release, Seaway Bill).',
+          'Kiểm tra tính hợp lệ chứng từ thanh toán quốc tế theo thư tín dụng (L/C).'
+        ]
+      },
+      {
+        title: 'Kiểm dịch, Hun trùng & Chứng nhận',
+        desc: 'Thực hiện trọn gói các thủ tục kiểm tra chuyên ngành bắt buộc đối với hàng nông sản, thực phẩm và bao bì gỗ xuất khẩu.',
+        items: [
+          'Đăng ký Kiểm dịch thực vật (Phytosanitary Certificate) cho cà phê, tiêu, điều, gạo.',
+          'Hun trùng container & pallet gỗ (Fumigation) theo tiêu chuẩn quốc tế ISPM 15.',
+          'Xin giấy chứng nhận lưu hành tự do (CFS), chứng nhận y tế (Health Certificate).'
+        ]
+      },
+      {
+        title: 'Bảo hiểm Hàng hóa & Quản trị Rủi ro',
+        desc: 'Bảo vệ giá trị lô hàng trước các rủi ro thiên tai, ẩm ướt, tổn thất trên biển và chủ động xử lý các tình huống phát sinh tại cảng.',
+        items: [
+          'Cấp đơn bảo hiểm hàng hóa đường biển theo điều kiện ICC (A), (B), (C).',
+          'Đàm phán gia hạn thời gian miễn phí lưu container/lưu bãi (Free DEM/DET).',
+          'Xử lý nhanh các sự cố điều chỉnh Manifest, sửa Bill hoặc đổi cảng dỡ hàng.'
+        ]
+      }
+    ];
+
+    function openServiceModal(index) {
+      const item = serviceDetails[index];
+      if (!item) return;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-desc').textContent = item.desc;
+      const listEl = document.getElementById('modal-list');
+      listEl.innerHTML = item.items.map(text => `<li class="flex items-start gap-2"><span class="text-hcargo-red font-bold">•</span><span>${text}</span></li>`).join('');
+      document.getElementById('service-modal').classList.remove('hidden');
+    }
+
+    function closeServiceModal() {
+      document.getElementById('service-modal').classList.add('hidden');
+    }
+
+    // 6. Định dạng nội dung báo giá & Chuyển thẳng sang Zalo / WhatsApp / Email
+    function buildQuoteMessage() {
+      const name = document.getElementById('q-name').value.trim() || 'Khách hàng mới';
+      const contact = document.getElementById('q-contact').value.trim() || 'Chưa để lại SĐT/Email';
+      const direction = document.getElementById('q-direction').value;
+      const incoterm = document.getElementById('q-incoterm').value;
+      const pol = document.getElementById('q-pol').value.trim() || 'Chưa xác định';
+      const pod = document.getElementById('q-pod').value.trim() || 'Chưa xác định';
+      const commodity = document.getElementById('q-commodity').value.trim() || 'Chưa ghi rõ';
+      const equipment = document.getElementById('q-equipment').value;
+      const note = document.getElementById('q-note').value.trim();
+
+      let msg = `Chào Ryan Nguyen (H-Cargo), tôi cần nhận báo giá vận chuyển:\n`;
+      msg += `• Khách hàng: ${name}\n`;
+      msg += `• Liên hệ: ${contact}\n`;
+      msg += `• Loại hình: ${direction} (${incoterm})\n`;
+      msg += `• Tuyến hàng: ${pol} ➔ ${pod}\n`;
+      msg += `• Mặt hàng: ${commodity}\n`;
+      msg += `• Loại Cont/SL: ${equipment}`;
+      if (note) {
+        msg += `\n• Ghi chú: ${note}`;
+      }
+      return msg;
+    }
+
+    function showToast(title, msg) {
+      const toast = document.getElementById('toast-box');
+      document.getElementById('toast-title').textContent = title;
+      document.getElementById('toast-msg').textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 6000);
+    }
+
+    function copyTextFallback(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+      } catch (e) {}
+      document.body.removeChild(textarea);
+    }
+
+    function sendQuoteToZalo() {
+      const message = buildQuoteMessage();
+      copyTextFallback(message);
+      showToast(
+        'Đã sao chép thông tin lô hàng!',
+        'Đang mở Zalo của Ryan Nguyen (0937925607) — bạn chỉ cần bấm Dán (Ctrl+V) và Gửi.'
+      );
+      window.open('https://zalo.me/0937925607', '_blank', 'noopener');
+    }
+
+    function sendQuoteToWhatsApp() {
+      const message = buildQuoteMessage();
+      const encoded = encodeURIComponent(message);
+      showToast(
+        'Đang chuyển sang WhatsApp...',
+        'Nội dung yêu cầu báo giá đã được điền sẵn vào khung chat của Ryan Nguyen.'
+      );
+      window.open(`https://wa.me/84937925607?text=${encoded}`, '_blank', 'noopener');
+    }
+
+    function sendQuoteToEmail() {
+      const pol = document.getElementById('q-pol').value.trim() || 'POL';
+      const pod = document.getElementById('q-pod').value.trim() || 'POD';
+      const subject = encodeURIComponent(`[Yêu cầu báo giá cước] ${pol} - ${pod} | H-Cargo`);
+      const body = encodeURIComponent(buildQuoteMessage());
+      window.location.href = `mailto:ryan.nguyen@hcargovn.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
